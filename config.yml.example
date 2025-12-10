@@ -1,0 +1,5 @@
+development:
+  password: PASSWORD
+  theme_id: "THEME_ID"
+  store: STORE
+  directory: theme
